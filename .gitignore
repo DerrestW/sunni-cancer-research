@@ -1,0 +1,17 @@
+.DS_Store
+.env*
+raw/
+private/
+credentials/
+*.fastq*
+*.fq*
+*.bam
+*.bai
+*.cram
+*.crai
+*.vcf*
+*.bcf
+*.pdf
+*.png
+*.jpg
+*.jpeg

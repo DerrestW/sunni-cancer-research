@@ -1,0 +1,22 @@
+{
+  "observation_date": "2026-12-03",
+  "source": "Authenticated Serova board, Review tab",
+  "access_url_included": false,
+  "scope": "Limited manual observation, not a complete export",
+  "specimen_collection_date": null,
+  "analysis_release_date": null,
+  "source_labels_and_counts": {
+    "In cassette": 30,
+    "Eligible": 143,
+    "Ineligible": 258
+  },
+  "comparability": "Do not equate these sidebar counts with earlier antigen-window or mutation counts without Serova's definition and version confirmation.",
+  "limitations": [
+    "Provider analysis not independently reproduced",
+    "Pipeline labels do not establish clinical benefit",
+    "Raw sequencing not acquired in this review",
+    "No Tempus sequencing files imported",
+    "Specimen identity and data provenance require confirmation"
+  ],
+  "public_release_status": "Summary published at family project owner request on 2026-12-03"
+}
