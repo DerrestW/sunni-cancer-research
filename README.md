@@ -6,7 +6,9 @@ We are seeking help with cancer bioinformatics, HLA interpretation, neoantigen e
 
 ## What is available
 
-This initial release contains a limited, source-attributed summary of the Serova board reviewed December 3, 2026:
+The [December 4 BostonGene file inventory](data/bostongene-file-inventory-2026-12-04.json) records the assay types and file counts listed in the delivery manifest. Recipient verification and the mapping to the December 3 board are pending.
+
+The December 3 release contains a limited, source-attributed summary of the Serova board reviewed December 3, 2026:
 
 - [Board overview](data/serova-board-review-2026-12-03.json): observed counts and limitations.
 - [Selected candidate labels](data/selected-candidate-labels-2026-12-03.csv): the 30 entries displayed under “In cassette”, preserving the provider's category labels. These are not 30 validated treatment targets.

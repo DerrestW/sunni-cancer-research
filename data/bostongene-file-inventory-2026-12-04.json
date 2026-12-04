@@ -1,0 +1,14 @@
+{
+  "snapshot_date": "2026-12-04",
+  "source": "BostonGene delivery manifest",
+  "verification_level": "File names counted in provider manifest; file contents and recipient download have not been verified.",
+  "format": "gzip-compressed FASTQ",
+  "files_by_assay": {
+    "tumor_rna_sequencing": 6,
+    "tumor_whole_exome_sequencing": 6,
+    "matched_normal_whole_exome_sequencing": 10
+  },
+  "total_fastq_files": 22,
+  "relationship_to_serova_board": "The December 3 board predates this delivery. Incorporation of these files has not been verified.",
+  "public_data_scope": "Inventory counts only."
+}
