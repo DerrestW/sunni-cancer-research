@@ -1,0 +1,26 @@
+{
+  "design_update_date": "2026-12-08",
+  "board_observed_date": "2026-12-14",
+  "run": "T1",
+  "sources": [
+    "Authenticated Serova Review tab",
+    "Serova December 8 design update"
+  ],
+  "review_tab_counts": {
+    "In cassette": 28,
+    "Eligible": 167,
+    "Ineligible": 218
+  },
+  "selected_by_provider_category": {
+    "FS": 1,
+    "FUS": 1,
+    "SNV": 25,
+    "TAA": 1
+  },
+  "provisional_windows": 30,
+  "retained_targets_reported_by_serova": 14,
+  "exact_display_label_matches_to_dec_3": 13,
+  "comparison_note": "Target identity and displayed window labels can differ. Serova identifies a retained fusion whose display label acquired a window suffix. Sequence-level equivalence requires a provider crosswalk.",
+  "input_status": "Serova reports use of newer BostonGene sequencing. Individual file checksums and inclusion of Tempus data have not been confirmed.",
+  "interpretation": "Candidate selection and model output alone cannot establish tumor presentation, a measured immune response or clinical benefit."
+}

@@ -6,7 +6,9 @@ We are seeking help with cancer bioinformatics, HLA interpretation, neoantigen e
 
 ## What is available
 
-The [December 4 BostonGene file inventory](data/bostongene-file-inventory-2026-12-04.json) records the assay types and file counts listed in the delivery manifest. Recipient verification and the mapping to the December 3 board are pending.
+The [December 14 review of the revised Serova design](data/serova-board-review-2026-12-14.json) records the T1 board counts and the December 8 provider update. The revised design contains 28 windows. Serova reports retaining 14 targets from the provisional design.
+
+The [December 4 BostonGene file inventory](data/bostongene-file-inventory-2026-12-04.json) records the assay types and file counts listed in the delivery manifest. Serova subsequently confirmed analyzing the newer BostonGene data for the revised design. File-level verification and Tempus inclusion remain open.
 
 The December 3 release contains a limited, source-attributed summary of the Serova board reviewed December 3, 2026:
 
